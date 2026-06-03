@@ -1,0 +1,15 @@
+{
+  "name": "jarvis",
+  "owner": { "name": "Rafael Espadim" },
+  "metadata": {
+    "description": "Marketplace de plugins do Jarvis.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "site-builder",
+      "source": "./site-builder",
+      "description": "Gera landing pages premium, responsivas e focadas em conversão (SEO local + GEO + WhatsApp) para negócios locais — skill gerar-site + design system landing-page-designer + comando /gerar-site. Funciona para qualquer nicho."
+    }
+  ]
+}

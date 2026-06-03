@@ -1,0 +1,8 @@
+{
+  "name": "site-builder",
+  "version": "1.0.0",
+  "description": "Gera landing pages bonitas, responsivas e focadas em conversão (WhatsApp) para negócios locais, com SEO local + GEO. Inclui a skill gerar-site (ação), o design system landing-page-designer e o comando /gerar-site. Self-contained (1 index.html), qualquer nicho.",
+  "author": { "name": "Rafael Espadim" },
+  "homepage": "https://github.com/",
+  "keywords": ["landing-page", "site", "design", "seo", "geo", "whatsapp", "local-business", "pt-br"]
+}
